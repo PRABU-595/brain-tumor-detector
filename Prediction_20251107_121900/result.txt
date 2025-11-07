@@ -1,0 +1,1 @@
+PREDICTION: Class_0\nCONFIDENCE: 48.2%\nCLASSES: ['Class_0', 'Class_1', 'Class_2']\nFOLDER: Prediction_20251107_121900

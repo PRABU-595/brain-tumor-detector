@@ -1,0 +1,11 @@
+{
+  "model": "brain_tumor_70acc.h5",
+  "image": "Y2.jpg",
+  "prediction": "No Tumor",
+  "confidence": 0.9948564767837524,
+  "probabilities": {
+    "Tumor": 0.005143479444086552,
+    "No Tumor": 0.9948564767837524
+  },
+  "timestamp": "2025-11-07T12:02:31.838005"
+}

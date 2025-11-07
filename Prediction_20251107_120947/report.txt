@@ -1,0 +1,15 @@
+[BRAIN TUMOR EVALUATION]
+Time        : 2025-11-07 12:09:48.599815
+Image       : C:\Users\iampr\Desktop\Dataset\brain_tumor_dataset\yes\Y2.jpg
+True Label  : Tumor
+Prediction  : No Tumor
+Confidence  : 99.5%
+---
+Accuracy    : 0.000
+Precision   : 0.000
+Recall      : 0.000
+F1 Score    : 0.000
+ROC-AUC     : nan
+---
+Folder      : Prediction_20251107_120947
+Model       : brain_tumor_70acc.h5

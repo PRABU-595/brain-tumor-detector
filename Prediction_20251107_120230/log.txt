@@ -1,0 +1,8 @@
+[LOG]
+Time   : 2025-11-07 12:02:31.838005
+Image  : C:\Users\iampr\Desktop\Dataset\brain_tumor_dataset\yes\Y2.jpg
+Model  : brain_tumor_70acc.h5
+Result : No Tumor (99.5%)
+Tumor  : 0.5%
+No Tumor: 99.5%
+Folder : Prediction_20251107_120230

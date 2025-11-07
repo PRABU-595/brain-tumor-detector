@@ -1,0 +1,16 @@
+{
+  "model": "brain_tumor_70acc.h5",
+  "image": "Y2.jpg",
+  "true_label": "Tumor",
+  "prediction": "No Tumor",
+  "confidence": 0.9948564767837524,
+  "prob_tumor": 0.9948564767837524,
+  "prob_no_tumor": 0.005143479444086552,
+  "correct": false,
+  "accuracy": 0.0,
+  "precision": "N/A",
+  "recall": 0.0,
+  "f1_score": "N/A",
+  "roc_auc": "N/A",
+  "timestamp": "2025-11-07T12:11:33.876866"
+}
