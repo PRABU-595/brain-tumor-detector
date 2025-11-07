@@ -1,0 +1,13 @@
+# Core ML & Data
+tensorflow==2.16.1
+numpy==1.26.4
+
+# Image Processing
+opencv-python==4.10.0.84
+Pillow==10.4.0
+
+# Visualization
+matplotlib==3.9.2
+
+# Optional: For future web app
+# streamlit==1.38.0
