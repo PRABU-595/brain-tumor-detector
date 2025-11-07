@@ -1,9 +1,0 @@
-{
-  "prediction": "brain_tumor_dataset",
-  "confidence": 48.2,
-  "classes": [
-    "brain_tumor_dataset",
-    "no",
-    "yes"
-  ]
-}
